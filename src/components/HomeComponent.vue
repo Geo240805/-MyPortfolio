@@ -76,7 +76,7 @@ import Imagen3 from '../assets/Imagen3.jpg';
 import Imagen4 from '../assets/Imagen4.jpg';
 import Imagen5 from '../assets/Imagen5.jpg';
 import Imagen6 from '../assets/Imagen6.jpg';
-import profileImage from '../assets/profile.jpg';
+import profileImage from '../assets/profile1.jpg';
 
 export default {
   name: 'HomeComponent',
